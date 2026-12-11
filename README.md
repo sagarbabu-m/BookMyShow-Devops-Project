@@ -1,10 +1,14 @@
 # 🎬 BookMyShow – End-to-End DevSecOps CI/CD Pipeline on AWS EKS
 
-\<p align="center">
+<p align="center">
 
-&#x20; \<img src="[https://img.shields.io/badge/Project-DevSecOps-blue?style=for-the-badge](https://img.shields.io/badge/Project-DevSecOps-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/CI%2FCD-Jenkins-red?style=for-the-badge&logo=jenkins](https://img.shields.io/badge/CI%2FCD-Jenkins-red?style=for-the-badge\&logo=jenkins)" />   \<img src="[https://img.shields.io/badge/Cloud-AWS-orange?style=for-the-badge&logo=amazonaws](https://img.shields.io/badge/Cloud-AWS-orange?style=for-the-badge\&logo=amazonaws)" />   \<img src="[https://img.shields.io/badge/Container-Docker-blue?style=for-the-badge&logo=docker](https://img.shields.io/badge/Container-Docker-blue?style=for-the-badge\&logo=docker)" />   \<img src="[https://img.shields.io/badge/Orchestration-Kubernetes-326CE5?style=for-the-badge&logo=kubernetes](https://img.shields.io/badge/Orchestration-Kubernetes-326CE5?style=for-the-badge\&logo=kubernetes)" />
+  <img src="https://img.shields.io/badge/Project-DevSecOps-blue?style=for-the-badge" alt="DevSecOps" />
+  <img src="https://img.shields.io/badge/CI%2FCD-Jenkins-red?style=for-the-badge&logo=jenkins" alt="Jenkins" />
+  <img src="https://img.shields.io/badge/Cloud-AWS-orange?style=for-the-badge&logo=amazonaws" alt="AWS" />
+  <img src="https://img.shields.io/badge/Container-Docker-blue?style=for-the-badge&logo=docker" alt="Docker" />
+  <img src="https://img.shields.io/badge/Orchestration-Kubernetes-326CE5?style=for-the-badge&logo=kubernetes" alt="Kubernetes" />
 
-\</p>
+</p>
 
 ## 📌 Project Overview
 
