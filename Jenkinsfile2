@@ -10,8 +10,8 @@ pipeline {
 
     environment {
         SCANNER_HOME = tool 'sonar-scanner'
-        DOCKER_IMAGE = 'kastrov/bms:latest'
-        EKS_CLUSTER_NAME = 'kastro-eks'
+        DOCKER_IMAGE = 'supreme91/bms:latest'
+        EKS_CLUSTER_NAME = 'sagar-eks'
         AWS_REGION = 'us-east-1'
     }
 
@@ -24,7 +24,7 @@ pipeline {
 
         stage('Checkout from Git') {
             steps {
-                git branch: 'main', url: 'https://github.com/KastroVKiran/Book-My-Show.git'
+                git branch: 'main', url: 'https://github.com/Supreme91/Book-My-Show.git'
                 sh 'ls -la'  // Verify files after checkout
             }
         }
@@ -94,7 +94,7 @@ pipeline {
             }
         }
 
-        stage('Deploy to EKS Cluster') {
+                stage('Deploy to EKS Cluster') {
             steps {
                 script {
                     sh '''
@@ -123,11 +123,11 @@ pipeline {
     post {
         always {
             emailext attachLog: true,
-                subject: "'${currentBuild.result}'",
+                subject: "${currentBuild.result}",
                 body: "Project: ${env.JOB_NAME}<br/>" +
                       "Build Number: ${env.BUILD_NUMBER}<br/>" +
                       "URL: ${env.BUILD_URL}<br/>",
-                to: 'kastrokiran@gmail.com',
+                to: 'sagarbabumareboina@gmail.com',
                 attachmentsPattern: 'trivyfs.txt'
         }
     }
